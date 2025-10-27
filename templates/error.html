@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Помилка завантаження даних</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 50px;
+        }
+        .error-box {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            border: 1px solid #f5c6cb;
+            border-radius: 8px;
+            background-color: #f7f7f7;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-box">
+        <h1>🚨 Помилка 404</h1>
+        <h2>Не вдалося завантажити дані</h2>
+        <p><strong>Деталі помилки:</strong> {{ message }}</p>
+        <p>Переконайтеся, що файл знаходиться у кореневій директорії програми.</p>
+    </div>
+</body>
+</html>

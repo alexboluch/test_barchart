@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+env/
+/lib/
+/include/
+/bin/
+/Scripts/
+pip-log.txt
+
+# Editor/OS Files
+.DS_Store
+.vscode/
+
+# Flask Specific
+instance/
